@@ -1,0 +1,31 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Music Visualizer - 音乐可视化</title>
+    <script src="https://cdnjs.cloudflare.com/ajax/libs/p5.js/1.7.0/p5.min.js"></script>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <div class="container">
+        <h1>🎵 Music Visualizer</h1>
+        <p>上传你的音乐文件，实时生成可视化效果</p>
+        
+        <div class="controls">
+            <input type="file" id="audioFile" accept="audio/*" />
+            <button id="playBtn">播放</button>
+            <button id="pauseBtn">暂停</button>
+            <button id="stopBtn">停止</button>
+        </div>
+        
+        <div id="p5-container"></div>
+        
+        <div class="info">
+            <p id="filename">选择一个音乐文件...</p>
+        </div>
+    </div>
+
+    <script src="sketch.js"></script>
+</body>
+</html>
